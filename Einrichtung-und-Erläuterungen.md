@@ -1,6 +1,6 @@
 # Einrichtung
 
-Die Einrichtung des Plugins ist relativ simpel, dennoch sind hier alle notwendigen Schritte vom Herunterladen bis zur fertigen Installation aufgeführt.
+Die Einrichtung des Plugins ist relativ simpel, dennoch sind hier alle notwendigen Schritte vom Herunterladen bis zur fertigen Installation aufgeführt. 
 
 ## Einrichtung von Funktionsattributen
 
